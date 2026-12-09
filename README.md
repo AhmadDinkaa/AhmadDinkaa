@@ -1,16 +1,73 @@
-## Hi there 👋
 
-<!--
-**AhmadDinkaa/AhmadDinkaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Ahmad 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+  HTML5 Game Developer | Interactive Web Experiences
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Building responsive browser games with polished visuals,
+  smooth animations and modular architecture.
+</p>
+
+---
+
+## About Me
+
+I'm a developer focused on HTML5 games, interactive web experiences
+and playable ads.
+
+My projects combine game mechanics, responsive design,
+visual effects and maintainable code.
+
+## Tech Stack
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PixiJS](https://img.shields.io/badge/PixiJS-E91E63?style=for-the-badge)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Howler.js](https://img.shields.io/badge/Howler.js-FF6B35?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## Featured Projects
+
+### Artifact Keeper
+
+A fantasy drag-and-drop browser game featuring:
+
+- Responsive portrait and landscape layouts
+- Interactive drag-and-drop mechanics
+- Character animations and visual effects
+- Custom layout editor
+- Audio management
+- Automated tests
+
+**Technologies:** PixiJS, JavaScript, GSAP, Howler.js, Vite
+
+[Live Demo](https://ahmaddinkaa.github.io/Artifact-Keeper/) ·
+[Source Code](https://github.com/AhmadDinkaa/Artifact-Keeper)
+
+---
+
+### Tic Tac Toe
+
+A modern browser-based Tic Tac Toe game featuring:
+
+- Responsive interface
+- Animated game elements
+- Modular architecture
+- Custom visual assets
+- Score tracking
+
+**Technologies:** PixiJS, JavaScript, GSAP
+
+[Live Demo](https://ahmaddinkaa.github.io/pixijs-tic-tac-toe/) ·
+[Source Code](https://github.com/AhmadDinkaa/pixijs-tic-tac-toe)
+
+---
+
+<p align="center">
+  Turning ideas into interactive experiences.
+</p>
