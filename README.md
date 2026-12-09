@@ -1,21 +1,17 @@
 
-<h1 align="center">Hi, I'm Ahmad 👋</h1>
-
-<h3 align="center">
-  HTML5 Game Developer | Interactive Web Experiences
-</h3>
-
-<p align="center">
-  Building responsive browser games with polished visuals,
-  smooth animations and modular architecture.
-</p>
-
----
-
 <p align="center">
   <img src="./assets/banner.png" alt="Ahmad Dinkaa — HTML5 Game Developer" width="100%">
 </p>
+
+## About Me
+
+I'm a developer focused on HTML5 games, interactive web experiences and playable ads.
+
+My projects combine game mechanics, responsive design, visual effects and maintainable code.
+
 ## Tech Stack
+
+
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![PixiJS](https://img.shields.io/badge/PixiJS-E91E63?style=for-the-badge)
