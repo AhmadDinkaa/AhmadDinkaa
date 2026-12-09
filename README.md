@@ -12,14 +12,9 @@
 
 ---
 
-## About Me
-
-I'm a developer focused on HTML5 games, interactive web experiences
-and playable ads.
-
-My projects combine game mechanics, responsive design,
-visual effects and maintainable code.
-
+<p align="center">
+  <img src="./assets/banner.png" alt="Ahmad Dinkaa — HTML5 Game Developer" width="100%">
+</p>
 ## Tech Stack
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
