@@ -24,7 +24,23 @@ My projects combine game mechanics, responsive design, visual effects and mainta
 
 ## Featured Projects
 
+
 ### Artifact Keeper
+
+<p align="center">
+  <a href="https://ahmaddinkaa.github.io/Artifact-Keeper/">
+    <img src="./assets/artifact-keeper-preview.png" alt="Artifact Keeper Gameplay" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://ahmaddinkaa.github.io/Artifact-Keeper/">
+    <img src="https://img.shields.io/badge/PLAY_NOW-238636?style=for-the-badge" alt="Play Now">
+  </a>
+  <a href="https://github.com/AhmadDinkaa/Artifact-Keeper">
+    <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github" alt="Source Code">
+  </a>
+</p>
 
 A fantasy drag-and-drop browser game featuring:
 
@@ -37,10 +53,8 @@ A fantasy drag-and-drop browser game featuring:
 
 **Technologies:** PixiJS, JavaScript, GSAP, Howler.js, Vite
 
-[Live Demo](https://ahmaddinkaa.github.io/Artifact-Keeper/) ·
-[Source Code](https://github.com/AhmadDinkaa/Artifact-Keeper)
-
 ---
+
 
 ### Tic Tac Toe
 
