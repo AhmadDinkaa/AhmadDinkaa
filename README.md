@@ -23,6 +23,40 @@ My projects combine game mechanics, responsive design, visual effects and mainta
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ## Featured Projects
+### Arcane Archer
+
+<p align="center">
+  <a href="https://ahmaddinkaa.github.io/arcane-archer/">
+    <img src="https://raw.githubusercontent.com/AhmadDinkaa/arcane-archer/main/docs/screenshots/qa-stage-2-aim-landscape.png" alt="Arcane Archer Gameplay" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://ahmaddinkaa.github.io/arcane-archer/">
+    <img src="https://img.shields.io/badge/PLAY_NOW-238636?style=for-the-badge" alt="Play Now">
+  </a>
+  <a href="https://github.com/AhmadDinkaa/arcane-archer">
+    <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github" alt="Source Code">
+  </a>
+  <a href="https://github.com/AhmadDinkaa/arcane-archer/blob/main/docs/media/gameplay.webm">
+    <img src="https://img.shields.io/badge/WATCH_GAMEPLAY-6366F1?style=for-the-badge" alt="Watch Gameplay">
+  </a>
+</p>
+
+A fantasy HTML5 archery game featuring:
+
+- Deterministic projectile physics
+- Continuous collision detection
+- Cinematic slow-motion Perfect Shots
+- Dynamic particle effects and camera animations
+- Responsive portrait and landscape layouts
+- Desktop and mobile controls
+- 28 automated tests and 4,000 verified trajectories
+
+**Technologies:** PixiJS, JavaScript, GSAP, Howler.js, Vite
+
+---
+
 
 
 ### Artifact Keeper
