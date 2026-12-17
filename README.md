@@ -23,6 +23,43 @@ My projects combine game mechanics, responsive design, visual effects and mainta
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ## Featured Projects
+### Aether Chess
+
+<p align="center">
+  <a href="https://aether-chess.onrender.com/">
+    <img src="https://raw.githubusercontent.com/AhmadDinkaa/aether-chess-showcase/main/assets/banner.webp" alt="Aether Chess" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://aether-chess.onrender.com/">
+    <img src="https://img.shields.io/badge/PLAY_NOW-238636?style=for-the-badge" alt="Play Now">
+  </a>
+  <a href="https://github.com/AhmadDinkaa/aether-chess-showcase">
+    <img src="https://img.shields.io/badge/PROJECT_SHOWCASE-181717?style=for-the-badge&logo=github" alt="Project Showcase">
+  </a>
+  <a href="https://github.com/AhmadDinkaa/aether-chess-showcase#gameplay-video">
+    <img src="https://img.shields.io/badge/WATCH_GAMEPLAY-6366F1?style=for-the-badge" alt="Watch Gameplay">
+  </a>
+</p>
+
+A full-stack, cross-platform chess platform featuring:
+
+- Real-time online multiplayer and matchmaking
+- Player accounts, Elo ratings and persistent game history
+- Custom Aether Engine and Stockfish integration
+- Interactive 2D and 3D chessboards
+- Advanced game analysis and intelligent training
+- PGN import and export
+- Web, PWA and Android support
+- 313 automated tests and 22 backend integration checks
+
+**Technologies:** TypeScript, React, Three.js, Node.js, Fastify, WebSocket, PostgreSQL, Stockfish, Capacitor
+
+---
+
+
+
 ### Arcane Archer
 
 <p align="center">
